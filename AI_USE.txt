@@ -1,0 +1,16 @@
+AI Declaration - Trotro Fare Calculator
+
+Project: Give Your Code A Face (Trotro Fare Calculator)
+Date: December 2, 2026
+
+AI Tools Used:
+- Lovable (Web app frontend generation)
+- Gemini (README formatting, reflection drafting, and GitHub upload guidance)
+
+How AI Was Used:
+1. Part 2 (Web App): Used Lovable to generate and refine the mobile-friendly web interface based on my fare calculator logic. All prompts used are recorded in order in the README.
+2. Documentation & Setup: Used Gemini to structure the README layout, organize the reflection within the 100-word limit, and guide me through uploading the files to GitHub.
+
+Original Work Statement:
+- Part 1 (the logic design, flowchart, and main.py Python code) was written and tested independently by me without AI code generation.
+- I ran all five test cases in both Python and the web app myself and verified every output and final edit before submission.
